@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.hero-section{
+    background: #ffc5a1;
+background: radial-gradient(circle, rgba(255, 197, 161, 1) 0%, rgba(227, 225, 225, 1) 100%);
+height: 100% !important;
+margin: 0;
+
+}
+.nav-bar{
+    gap: 5px !important;
+}
+.features-section{
+    text-align: center;
+}
+.email-box{
+    width: 50%;
+}
